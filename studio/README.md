@@ -11,3 +11,6 @@ Steps for one story:
 
 House rules: prophets, their families, companions and angels are never drawn or voiced; no recitation recordings (copyright claims) and no AI recitation; every source is shown on screen.
 Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppins (SIL Open Font Licence).
+
+## Quran facts (dots of light, no narrator)
+`count.py` makes the counts (`data.json`) from the Quranic Arabic Corpus and Tanzil text, saved in `q/`. Then `node studio/quranfacts/render.js <frames dir>`, `python studio/quranfacts/sound.py <out.wav>`, and join the two with ffmpeg at 30 fps.

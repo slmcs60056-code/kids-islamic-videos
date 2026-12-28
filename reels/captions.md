@@ -45,3 +45,20 @@ All videos are 9:16, 1080x1920, voice and quiet sound effects only (no music, no
 #SignsOfAllah #Quran #HoneyBee #IslamAndNature #Subhanallah
 
 **TikTok:** This bee has 2 stomachs, and one isn't for her 🐝 #signsofallah #quran #honeybee #muslimtiktok
+
+## 05 The whole Quran at once
+
+**Instagram**
+What if you could see the whole Quran at once? ✨ Every light is one verse.
+
+114 surahs. 114 Bismillahs: one surah opens without it, and another holds it twice.
+Allah's name, 2,699 times. And one surah has it in every single verse.
+Then, when His servants ask about Him: "Indeed I am near." (2:186)
+
+Which one touched your heart? 🤍 Save this and send it to someone who needs to hear "I am near".
+
+Sources: Quran 9:1, 27:30, 58:1, 2:186. Counts from the Quranic Arabic Corpus (Hafs text). English: Saheeh International. Other counting methods can give slightly different totals.
+#Quran #IslamicReminder #Allah #QuranFacts #Muslim
+
+**TikTok**
+Every light is one verse of the Quran ✨ wait for the last one 🤍 #Quran #QuranFacts #IslamicReminder #MuslimTok
