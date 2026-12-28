@@ -1,0 +1,13 @@
+# Studio: how the reels are made
+
+- `engine.js`, `props.js`, `render.js`: the hand-drawn parchment style (from the black cat video). Each story has its own `voice.py` (script), `film.js` (drawings) and `timing.js` (word times, generated).
+- `bee/`: the 3D style, made with three.js (`scene.js`, `render.js`).
+- `narrator.py`, `talk.py`: storyteller voice (Kokoro) with a time for every word. `sound.py`, `synth.py`: quiet effects, no music. `make.sh`: sound, encode, loudness.
+
+Steps for one story:
+1. `python <name>/voice.py <work>` from a folder that holds `model/` (kokoro-onnx v1.0 files) and `asr/` (sherpa-onnx zipformer gigaspeech). Copy `<work>/timing.js` into `<name>/`.
+2. `node render.js <name> <frames>`, or `node bee/render.js <three package> bee/timing.js <frames>`.
+3. `bash make.sh <name> fire|birds|none|bee <work> <frames> out.mp4`.
+
+House rules: prophets, their families, companions and angels are never drawn or voiced; no recitation recordings (copyright claims) and no AI recitation; every source is shown on screen.
+Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppins (SIL Open Font Licence).

@@ -1,0 +1,52 @@
+"""python sound.py narration48.wav timing.js pops.json|- out.wav mood     Voice with quiet sound effects. No music.
+mood: fire | birds | none | bee"""
+import json, os, re, sys
+js = open(sys.argv[2]).read(); get = lambda k: json.loads(re.search(rf"const {k}=(.*);", js)[1])
+END = get("END"); os.environ["FILM_SECONDS"] = str(round(END*30)/30); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from synth import *
+import synth, soundfile as sf
+CARDS, mood = get("CARDS"), sys.argv[5]; at = {c["name"]: c["start"] for c in CARDS}; nx = {c["name"]: (CARDS[i+1]["start"] if i+1 < len(CARDS) else END) for i, c in enumerate(CARDS)}
+n = lambda w: re.sub('[^a-z]', '', w.lower())
+def say(card, w, k=0): return [q[1] for l in next(c for c in CARDS if c["name"] == card)["lines"] for ch in l["chunks"] for q in ch if n(q[0]) == w][k]
+def popp(f): t = tt(.09); return np.sin(2*np.pi*(f*t+f*3*t*t))*np.exp(-t*42)*np.minimum(1, t/.003)
+def tap(): t = tt(.03); return band(len(t), 1800, 6500)*np.exp(-t*190)
+def thud(): t = tt(.35); return np.sin(2*np.pi*(80*t+3*(1-np.exp(-t*40))))*np.exp(-t*14)+.35*band(len(t), 300, 3000)*np.exp(-t*60)
+def drop(): t = tt(.09); f = rng.uniform(500, 1200); return np.sin(2*np.pi*(f*t+f*4*t*t))*np.sin(np.pi*t/t[-1])*np.exp(-t*14)
+def bed(a, b, x, g, up=.4, pan=0): i = int(a*SR); m = min(len(x), int((b-a)*SR), N-i); e = np.minimum(1, np.minimum(np.arange(m), np.arange(m)[::-1])/(up*SR)); fx[i:i+m, 0] += x[:m]*e*g*(1-pan); fx[i:i+m, 1] += x[:m]*e*g*(1+pan)
+def fire(a, b, g=.03):
+    m = int((b-a)*SR); bed(a, b, band(m, 60, 420)*(1+.35*np.sin(2*np.pi*.7*np.arange(m)/SR)), g)
+    for t in np.sort(rng.uniform(a, b, int((b-a)*11))): add(fx, t, tap(), g*rng.uniform(.4, 2.2), rng.uniform(-.6, .6))
+def buzz(a, b, g=.03, f0=225):
+    m = int((b-a)*SR); t = np.arange(m)/SR; f = f0*(1+.03*np.sin(2*np.pi*1.3*t)+.015*np.sin(2*np.pi*4.1*t)); p = 2*np.pi*np.cumsum(f)/SR; bed(a, b, sum(np.sin(h*p+h)/h**1.3 for h in range(1, 9))*(.8+.2*np.sin(2*np.pi*2.2*t)), g)
+for c in CARDS[:-1]:
+    if c["start"] > 0: swoosh(c["start"]-.1, .45, 500, 3500, .022, .3, -.3)
+    for i, ch in enumerate(re.sub(r"\{\w:|\}|\n", "", c["title"])):
+        if ch != ' ' and i % 2 == 0: add(fx, c["start"]+.12+i/34, tap(), .016*rng.uniform(.6, 1), .1)
+if sys.argv[3] != '-':
+    last = -9
+    for j, t in enumerate(json.load(open(sys.argv[3]))):
+        if 0 < t < END and t-last > .1: add(fx, t-.02, popp(380+40*(j % 4)), .055, .2*(-1)**j); last = t
+    swoosh(at["send"]+.5, 2.1, 700, 3000, .02, -.5, .5); add(fx, at["last"]+1.2, bell(81, 2.5), .045)
+if mood == 'fire':
+    fire(0, nx["hook"], .03); fire(at["burn"], nx["words"], .026); fire(at["ayah"], at["ayah"]+1.5, .02); fire(at["obey"], say("obey", "obeyed"), .026); fire(at["us"], nx["us"], .012); add(fx, say("burn", "burn"), thud(), .32)
+    for i, m in enumerate((76, 81, 88)): add(fx, say("obey", "obeyed")+.1+i*.13, bell(m, 2.2), .035)
+if mood == 'birds':
+    for k in ("hook", "out", "hadith", "notice", "part", "mean", "fly", "send", "last"): flock(at[k]+.2, nx[k]-.2, 1, max(2, int((nx[k]-at[k])*1.1)), .022)
+    for t in (at["out"]+.5, say("notice", "not"), at["part"]+.2, say("out", "comes")-.4):
+        for j in range(9): add(fx, t+j*.11, flap(), .035, -.4+j*.1)
+if mood == 'bee':
+    ln = say("flower", "lands"); flock(.2, END-2, 0, int(END*.35), .009)
+    buzz(at["flower"], ln+.5, .05); buzz(at["fly"], nx["fly"], .042); buzz(at["comb"], nx["comb"], .014, 190); buzz(say("fan", "beat")-.2, say("fan", "thick"), .05, 240); buzz(at["spoon"], nx["spoon"], .016); buzz(at["quran"], at["quran"]+3, .026)
+    for t in (say("hook", "stomachs"), say("hook", "not"), say("flower", "water"), say("tank", "honey"), say("tank", "valve"), say("tank", "own"), say("enzyme", "enzymes"), say("enzyme", "sugar"), say("comb", "six"), say("fan", "beat"), say("spoon", "twelfth")): add(fx, t-.05, popp(420), .06)
+    for a, b in ((say("flower", "sips"), nx["flower"]), (at["tank"]+1, say("tank", "valve")), (at["enzyme"], nx["enzyme"])):
+        for t in np.arange(a, b, .16): add(fx, t+rng.uniform(0, .1), drop(), .03*rng.uniform(.4, 1), rng.uniform(-.4, .4))
+    add(fx, say("comb", "drop")+.1, drop(), .12); add(fx, say("spoon", "twelfth"), drop(), .14); add(fx, say("spoon", "twelfth")+.05, bell(93, 1.2), .03)
+    for i, m in enumerate((76, 81, 88)): add(fx, say("fan", "honey")+i*.12, bell(m, 2.2), .04)
+v = sf.read(sys.argv[1])[0]; v = v[:N] if len(v) >= N else np.pad(v, (0, N-len(v)))
+AY = get("AYAH"); gate = np.ones(N)                               # quieter effects while the verse is read
+spans = [(a, b) for a, b, *_ in AY] or ([(say("quran", "from")-.3, say("quran", "people")+.8)] if "quran" in at else [])
+for a, b in spans: gate *= np.interp(T, [a-.6, a-.1, b+.1, b+.6], [1, .0, .0, 1])
+fxg = reverb(fx, .7, .1)*gate[:, None]
+on = v[np.abs(v) > .02*np.abs(v).max()]; v = v*10**(-17/20)/np.sqrt((on**2).mean()); x = v[:, None]+fxg; x = x*1.3
+x = np.where(np.abs(x) > .7, np.sign(x)*(.7+.22*np.tanh((np.abs(x)-.7)/.22)), x); assert np.isfinite(x).all(); sf.write(sys.argv[4], x, SR)
+m = np.abs(v) > .02; print("peak", round(np.abs(x).max(), 2), "effects vs voice dB", round(20*np.log10(np.sqrt((fxg**2).mean())/np.sqrt((v[m]**2).mean())), 1))
