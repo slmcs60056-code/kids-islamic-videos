@@ -81,3 +81,21 @@ Sources: Quran 88:17 (meaning, after Saheeh International). Hump, lashes, eyelid
 
 **TikTok**
 Try building an animal for the desert 🐪 wait for the end #Quran #SignsOfAllah #Camel #MuslimTok
+
+## 07 Except one (the prophets, and Prophet Muhammad ﷺ)
+
+**Instagram**
+Allah called the prophets by their names. Except one. 🤍
+
+"O Adam." "O Nuh." "O Ibrahim." "O Musa." "O Isa."
+But in the whole Quran, He never once calls: "O Muhammad." He says "O Prophet" 13 times and "O Messenger" twice.
+
+And the Prophet ﷺ said: "I love to see my brothers." His companions asked, "Aren't we your brothers?" He said: "You are my companions. Our brothers are those who have not yet come."
+
+He was speaking about us. Send salawat upon him in the comments ﷺ
+
+Sources: Quran 2:33, 11:46, 37:104, 20:11, 38:26, 19:7, 19:12, 3:55, 94:4. Sahih Muslim 249. Counts from the Quranic Arabic Corpus (Hafs text). English: Saheeh International. He is also named once as Ahmad (61:6) and called "O you who wraps himself" (73:1, 74:1).
+#ProphetMuhammad #Quran #Prophets #IslamicReminder #Muslim
+
+**TikTok**
+Allah called the prophets by their names. Except one 🤍 wait for the end #ProphetMuhammad #Quran #IslamicReminder #MuslimTok
