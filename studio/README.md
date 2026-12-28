@@ -14,3 +14,6 @@ Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppi
 
 ## Quran facts (dots of light, no narrator)
 `count.py` makes the counts (`data.json`) from the Quranic Arabic Corpus and Tanzil text, saved in `q/`. Then `node studio/quranfacts/render.js <frames dir>`, `python studio/quranfacts/sound.py <out.wav>`, and join the two with ffmpeg at 30 fps.
+
+## The camel (3D)
+`camel/model.js` sculpts the camel (bones, muscles, hump, skin), `camel/scene.js` is the film. `bash studio/camel/render.sh <three package dir> <frames dir>`, then `make.sh camel desert <work dir> <frames dir> <out.mp4>`.

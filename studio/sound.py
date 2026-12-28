@@ -1,5 +1,5 @@
 """python sound.py narration48.wav timing.js pops.json|- out.wav mood     Voice with quiet sound effects. No music.
-mood: fire | birds | none | bee"""
+mood: fire | birds | none | bee | desert"""
 import json, os, re, sys
 js = open(sys.argv[2]).read(); get = lambda k: json.loads(re.search(rf"const {k}=(.*);", js)[1])
 END = get("END"); os.environ["FILM_SECONDS"] = str(round(END*30)/30); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -42,9 +42,31 @@ if mood == 'bee':
         for t in np.arange(a, b, .16): add(fx, t+rng.uniform(0, .1), drop(), .03*rng.uniform(.4, 1), rng.uniform(-.4, .4))
     add(fx, say("comb", "drop")+.1, drop(), .12); add(fx, say("spoon", "twelfth"), drop(), .14); add(fx, say("spoon", "twelfth")+.05, bell(93, 1.2), .03)
     for i, m in enumerate((76, 81, 88)): add(fx, say("fan", "honey")+i*.12, bell(m, 2.2), .04)
+if mood == 'desert':
+    def wind(a, b, g):                                            # soft gusts
+        m = int((b-a)*SR); t = np.arange(m)/SR; bed(a, b, band(m, 180, 700)*(.6+.4*np.sin(2*np.pi*.23*t+1))+.35*band(m, 900, 2600)*(.5+.5*np.sin(2*np.pi*.31*t)), g, .8)
+    def snap(): t = tt(.12); return np.sin(2*np.pi*(150*t+2*(1-np.exp(-t*60))))*np.exp(-t*34)+.4*band(len(t), 900, 5000)*np.exp(-t*90)
+    def step(): t = tt(.22); return band(len(t), 250, 2600)*np.minimum(1, t/.02)*np.exp(-t*16)
+    def gulp(): t = tt(.16); return np.sin(2*np.pi*(210*t+900*t*t))*np.sin(np.pi*t/t[-1])
+    wind(0, END, .016); wind(at["eyes"], say("eyes", "third"), .06); wind(at["quran"], END, .012)
+    for i, t in enumerate(np.linspace(.15, 2.5, 22)): add(fx, t, snap(), .1*rng.uniform(.6, 1), .5-i/22)
+    swoosh(.1, 2.4, 300, 2200, .025, .6, -.6); swoosh(say("feet", "soft"), 1.5, 150, 900, .06, 0, 0); add(fx, say("feet", "sink"), thud(), .22); swoosh(say("feet", "so")-.1, .6, 300, 2500, .035, 0, 0)
+    for k in (0, .12): add(fx, say("feet", "wide")+k, popp(300), .09); add(fx, say("feet", "wide")+k, thud(), .16)
+    for i in range(8): add(fx, say("feet", "now")+.1+i*.36, step(), .035, .2*(-1)**i)
+    for t in (say("hump", "hump"), say("hump", "fat")): swoosh(t-.1, .7, 200, 1400, .045, 0, 0); add(fx, t+.35, popp(230), .1)
+    for t in (say("hump", "it", 1), say("hump", "fuel"), say("eyes", "rows"), say("eyes", "lashes"), say("eyes", "third"), say("nose", "fold"), say("nose", "catch"), say("drink", "hundred")-.4, say("blood", "oval"), say("blood", "twice")): add(fx, t-.05, popp(420), .06)
+    for t in (say("eyes", "third"), say("eyes", "wipes")+.2): swoosh(t, .7, 1200, 5200, .04, -.4, .4)
+    add(fx, say("eyes", "shut"), thud(), .22)
+    for i in range(3): swoosh(say("nose", "breathes")-.4+i*1.0, .8, 500, 2400, .05, 0, -.5)
+    for t in np.arange(say("nose", "catch")-.2, nx["nose"], .13): add(fx, t+rng.uniform(0, .08), drop(), .035*rng.uniform(.4, 1), rng.uniform(-.4, .4))
+    for t in np.arange(at["drink"]+.3, nx["blood"]-.4, .5): add(fx, t, gulp(), .05 if t < nx["drink"] else .022); add(fx, t+.2, drop(), .05 if t < nx["drink"] else .02, -.3)
+    for i in range(7): add(fx, say("blood", "burst")+.08+i*.07, popp(260+60*i), .1, -.4+i*.13)
+    swoosh(say("reveal", "camel")-.95, 1.3, 400, 3800, .05, .6, -.6)
+    for i, m in enumerate((69, 76, 81, 88)): add(fx, say("reveal", "allah")+.05+i*.12, bell(m, 2.6), .035)
+    for i in range(int((END-at["quran"]-.5)/.42)): add(fx, at["quran"]+.2+i*.42, step(), .02, .3*(-1)**i)
 v = sf.read(sys.argv[1])[0]; v = v[:N] if len(v) >= N else np.pad(v, (0, N-len(v)))
 AY = get("AYAH"); gate = np.ones(N)                               # quieter effects while the verse is read
-spans = [(a, b) for a, b, *_ in AY] or ([(say("quran", "from")-.3, say("quran", "people")+.8)] if "quran" in at else [])
+spans = [(a, b) for a, b, *_ in AY] or ([(say("quran", "from")-.3, say("quran", "people")+.8)] if "quran" in at and mood == 'bee' else [(say("quran", "do")-.2, nx["quran"]-1.2)] if mood == 'desert' else [])
 for a, b in spans: gate *= np.interp(T, [a-.6, a-.1, b+.1, b+.6], [1, .0, .0, 1])
 fxg = reverb(fx, .7, .1)*gate[:, None]
 on = v[np.abs(v) > .02*np.abs(v).max()]; v = v*10**(-17/20)/np.sqrt((on**2).mean()); x = v[:, None]+fxg; x = x*1.3

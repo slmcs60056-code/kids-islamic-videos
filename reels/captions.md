@@ -62,3 +62,22 @@ Sources: Quran 9:1, 27:30, 58:1, 2:186. Counts from the Quranic Arabic Corpus (H
 
 **TikTok**
 Every light is one verse of the Quran ✨ wait for the last one 🤍 #Quran #QuranFacts #IslamicReminder #MuslimTok
+
+## 06 Build an animal for the desert (3D)
+
+**Instagram**
+Your job: build an animal that can live in the desert. 🐪
+
+Soft sand? Wide, padded feet. No food for days? A hump packed with up to 36 kg of fat. Blowing sand? Two rows of lashes, a third eyelid and nostrils that shut. So thirsty she drinks 100 litres in 10 minutes? Blood cells that swell to more than twice their size without bursting.
+
+You did not make her. Allah did.
+
+"Do they not look at the camels, how they are created?" (Quran 88:17)
+
+Which part amazed you most? 👇
+
+Sources: Quran 88:17 (meaning, after Saheeh International). Hump, lashes, eyelid, nostrils and feet: National Geographic. Drinking and blood cells: Frontiers in Veterinary Science, 2023. Water caught in the nose: Schmidt-Nielsen and others, 1981.
+#Quran #Camel #SignsOfAllah #IslamicReminder #Muslim
+
+**TikTok**
+Try building an animal for the desert 🐪 wait for the end #Quran #SignsOfAllah #Camel #MuslimTok
