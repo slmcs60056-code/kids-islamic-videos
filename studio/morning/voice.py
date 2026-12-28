@@ -12,7 +12,7 @@ CARDS = [
  ("phone", "But we count what\n{r:THEY} have", "", [("But what do we do? We pick up our phones, and count what other people have.", .8)]),
  ("count", "“You could {o:NEVER} count them”", "Quran 14:34 · meaning", [("And Allah says: If you tried to count His blessings, you could never count them all.", 1.0, .95)]),
  ("ask", "And if one is {r:MISSING}?", "Quran 2:186", [("And if one of the three is missing for you today, ask Him.", .4), ("He is near.", .9, .9)]),
- ("tomorrow", "Before you touch your phone", "", [("So tomorrow, before you touch your phone, say:", .4), ("Alhamdulillah.", 1.0, .9)]),
+ ("tomorrow", "Before you touch your phone", "", [("So tomorrow, before you touch your phone, say:", .4), ("Alhamdulillah.", 1.0, .92)]),
  ("send", "Send this to someone who\nneeds it {g:TODAY}", "", [("Send this to someone who needs it today.", .8)]),
 ]
 build(CARDS, sys.argv[1], blend(am_fenrir=.6, am_puck=.4), "en-us", "", json.load(open(src+"/../ayat.json")), speed=0.98)
