@@ -5,16 +5,7 @@ const EN=['the {g:Ever-Living}, the {g:Sustainer}','No {b:drowsiness} overtakes 
 const HOT=[['ٱلْحَىُّ','ٱلْقَيُّومُ'],['سِنَةٌۭ','نَوْمٌۭ'],['ٱلسَّمَٰوَٰتِ','ٱلْأَرْضِ'],['إِلَّا'],['بَيْنَ','أَيْدِيهِمْ','خَلْفَهُمْ'],['إِلَّا'],['ٱلسَّمَٰوَٰتِ','وَٱلْأَرْضَ'],['وَلَا','يَـُٔودُهُۥ'],['ٱلْعَلِىُّ','ٱلْعَظِيمُ']];
 const LINK=['TWO NAMES','NEVER SLEEPS, NEVER TIRES','THE HEAVENS AND THE EARTH','“EXCEPT”'];
 const AB='ابتثجحخدذرزسشصضطظعغفقكلمنهوي'.split('');
-let D,S={},ORD=[];const nw=w=>w.toLowerCase().replace(/[^a-z0-9]/g,''),LN=(k,i)=>D.lines.filter(l=>l.k===k)[i],w_=(k,w,o=0)=>{const q=D.lines.filter(l=>l.k===k).flatMap(l=>l.w).filter(q=>nw(q[0])===w)[o];if(!q)throw Error(k+' '+w);return q[1]};
-const on=(t,a,b=a,i=.45,o=.45)=>win(t,S[a][0]-.1,S[b][1]+.12,i,o);
-const TAU=6.28318,CX=540,CY=985,RR=292,node=i=>{const a=(-70+i*40)*TAU/360;return[CX+Math.cos(a)*RR,CY+Math.sin(a)*RR]};
-const arc=(x,y,r,a0,a1,col,w,al)=>{if(al<=0||r<=0)return;c.globalAlpha=cl(al);c.strokeStyle=col;c.lineWidth=w;c.lineCap='round';c.shadowColor=col;c.shadowBlur=14;c.beginPath();c.arc(x,y,r,a0,a1);c.stroke();c.shadowBlur=0;c.globalAlpha=1};
-const ch=(s,x,y,size,col,al,blur=18,f='Amiri')=>{if(al<=0)return;c.globalAlpha=cl(al);c.font=`${size}px ${f}`;c.textAlign='center';c.textBaseline='alphabetic';c.fillStyle=col;c.shadowColor=col;c.shadowBlur=blur;c.fillText(s,x,y);c.shadowBlur=0;c.globalAlpha=1;c.textAlign='left'};
-function stars(t){for(let i=0;i<420;i++){const x=hash(i+1)*W,y=(hash(i+901)*H+t*(3+5*hash(i+33)))%H,a=(.1+.32*hash(i+55))*(.65+.35*Math.sin(t*(.5+hash(i))+i)),r=.8+1.5*hash(i+77);c.globalAlpha=a*ss(t/1+.4);c.fillStyle='#9db9ea';c.fillRect(x-r,y-r,2*r,2*r)}c.globalAlpha=1}
-// the spoken words, lit one by one
-function caption(t){let L=null;for(const l of D.lines)if(t>=l.s-.12)L=l;if(!L||L.ar)return;const nx=D.lines[D.lines.indexOf(L)+1],end=Math.min(L.e+.55,nx?nx.s-.1:1e9),al=ss((t-L.s+.12)/.22)*(1-ss((t-end+.18)/.18));if(al<=0)return;c.font='46px SrcSerif';c.textAlign='left';c.textBaseline='alphabetic';const sp=13,wd=L.w.map(q=>c.measureText(q[0]).width),rows=[];const tot=wd.reduce((a,b)=>a+b+sp,0),n=Math.ceil(tot/860),lim=Math.min(900,tot/n+130);let r=[],s=0;wd.forEach((v,i)=>{if(s+v>lim&&r.length){rows.push([r,s]);r=[];s=0}r.push(i);s+=v+sp});rows.push([r,s]);
-  rows.forEach(([ix,sw],k)=>{let x=540-(sw-sp)/2;ix.forEach(i=>{const q=L.w[i],p=ss((t-q[1]+.06)/.16),now=t>=q[1]-.05&&t<q[2]+.05;c.globalAlpha=al*lerp(.28,1,p);c.fillStyle=now?GOLD:INK;c.shadowColor=GOLD;c.shadowBlur=now?20:0;c.fillText(q[0],x,1462+k*62);c.shadowBlur=0;x+=wd[i]+sp})});c.globalAlpha=1}
-const ref=(s,y,t,at,al)=>text(s,540,y,22,{f:'u',t,at,col:GOLD,al,ls:4,gap:.03});
+const CX=540,CY=985,RR=292,node=i=>{const a=(-70+i*40)*TAU/360;return[CX+Math.cos(a)*RR,CY+Math.sin(a)*RR]};
 // letters that read the same from both ends: light runs one way, then back, then each letter meets its twin
 function mirror(LT,Y,t,al,t0,t1,t2,gapx,cir=1e9){const cb=ss((t-cir)/1.1);const n=LT.length,m=(n-1)/2,X=i=>540+(m-i)*gapx;if(al<=0)return;
   const run=(a,d,dir)=>{const p=(t-a)/d;if(p<=-.1||p>=1.1)return-9;return dir>0?p*(n-1):(1-p)*(n-1)};const u=run(t0,1.1,1),v=run(t1,1.25,-1);
@@ -56,4 +47,3 @@ function frame(t){G={y:0,z:0};c.globalAlpha=1;back(t);stars(t);
     ringOf(t,a,{born:g-.3,num:0,cy:y,s:1.05});const q=ss((t-g-.6)/1.2);arc(x,y,RR*1.05,0,TAU,GOLD,3,a*q*.8);glow(SG,x,y,520,.17*a*q);ring(x,y,t,g+.9,a);text('READ IT TONIGHT',540,1190,56,{f:'d',t,at:s0+.2,al:a,ls:7,gap:.14});ref('SAHIH AL-BUKHARI 5010',1255,t,g+.4,a*(1-ss((t-sd+.3)/.3)));
     text('Quran text and verse numbers: Tanzil (Hafs).\nThe ring is a pattern noticed by readers of the Quran, not a hadith.',540,1262,20,{f:'u',t,at:sd,col:DIM,al:a,gap:.01})}}
   caption(t)}
-async function init(d){document.body.style.margin=0;document.body.append(cv);D=d;for(const l of d.lines){if(!S[l.k]){S[l.k]=[l.s,l.e];ORD.push(l.k)}S[l.k][1]=l.e}ORD.forEach((k,i)=>{if(ORD[i+1])S[k][1]=Math.max(S[k][1],S[ORD[i+1]][0]-.12)});await Promise.all([...document.fonts].map(f=>f.load()))}

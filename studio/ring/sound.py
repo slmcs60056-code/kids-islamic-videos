@@ -22,9 +22,4 @@ for i in (0,1):
 whoosh(a("ummi"),.07);breath(a("ummi")+.6,4,.07);ticks(a("ummi")+1+g.uniform(0,3.6,40),.018)
 boom(a("reflect")+.4,38,.8);breath(a("reflect")+1,2.6,.06)
 whoosh(a("guard"),.08);t=w("guard","guard");ticks(t-.18+np.arange(9)*.13,.05,60);boom(t+.9,38,.8);breath(a("send"),4,.06);boom(w("send","every"),42,.4)
-save(sys.argv[2]);fx,_=sf.read(sys.argv[2]);v,sr=sf.read(sys.argv[1]);n=len(fx);v=np.interp(np.arange(n)/R,np.arange(len(v))/sr,v,right=0)
-s=np.arange(n)/R;e=np.ones(n)
-for l in D["lines"]:
-    lo,k,q=(l["s"]-.05,0.,.35) if l["ar"] else (l["s"],.62,.18)
-    e=np.minimum(e,1-(1-k)*np.clip(np.minimum((s-lo+q)/q,(l["e"]+.1+q-s)/q),0,1))
-rms=lambda z:np.sqrt((z**2).mean());fx=fx*e[:,None];fx*=rms(v)*10**(-9/20)/rms(fx);mix=fx+v[:,None];mix=np.tanh(mix/abs(mix).max()*1.9);sf.write(sys.argv[2],(mix/abs(mix).max()*.9).astype("f4"),R);print("effects",round(20*np.log10(rms(fx)/rms(v)),1),"dB under the voice")
+mix(sys.argv[1],sys.argv[2],D)

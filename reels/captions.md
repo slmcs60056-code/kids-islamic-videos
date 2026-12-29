@@ -151,3 +151,23 @@ Sources: Quran 2:255, 21:33, 74:3, 2:143, 3:154, 48:29, 29:48, 4:82. Greatest ve
 
 **TikTok**
 Ayatul Kursi is a circle, and once you see it you can't unsee it ✨ #AyatulKursi #Quran #QuranFacts #Islam #Muslim
+
+## 11 Do kalme: daily zikr (Urdu)
+
+**Instagram**
+Sirf do kalme. Kehne mein halke, tarazu mein bhaari, aur Allah ko bohat pyaare. 🤍
+
+سُبْحَانَ اللَّهِ وَبِحَمْدِهِ
+SubhanAllahi wa bihamdihi
+سُبْحَانَ اللَّهِ الْعَظِيمِ
+SubhanAllahil Azeem
+
+Aur jo din mein 100 baar "SubhanAllahi wa bihamdihi" kahe, us ke gunah maaf kar diye jaate hain, chahe samundar ki jhaag ke barabar hon.
+
+Save kijiye aur roz parhiye. Aaj ke 100 ho gaye? Comment mein "SubhanAllah" likhiye ✨
+
+Sources: Sahih al-Bukhari 6406 aur 6405. Quran 13:28.
+#Zikr #SubhanAllah #DailyZikr #Urdu #IslamicReminder
+
+**TikTok**
+Sirf do kalme, tarazu mein bohat bhaari ✨ Aaj ke 100 abhi shuru kijiye #Zikr #SubhanAllah #Urdu #IslamicReminder #DailyZikr

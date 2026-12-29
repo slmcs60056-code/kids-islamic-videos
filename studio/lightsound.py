@@ -36,3 +36,9 @@ def save(path):
     for c in(0,1):
         k=np.fft.irfft(np.fft.rfft(o[:,c],M)*np.fft.rfft(np.convolve(ir[:,c],np.hanning(12)/6,'same'),M),M)[:len(o)];lo=np.convolve(k,np.ones(300)/300,'same');k-=lo;o[:,c]+=k*.011
     o=o[:n];o[-R:]*=np.linspace(1,0,R)[:,None];o=np.tanh(o*1.9);sf.write(path,(o/abs(o).max()*.89).astype('f4'),R)
+def mix(narration,path,D):
+    """effects under the narrator: softer while they speak, silent under the Arabic"""
+    save(path);fx,_=sf.read(path);v,sr=sf.read(narration);n=len(fx);v=np.interp(np.arange(n)/R,np.arange(len(v))/sr,v,right=0);s=np.arange(n)/R;e=np.ones(n)
+    for l in D["lines"]:
+        lo,k,q=(l["s"]-.05,0.,.35) if l["ar"] else (l["s"],.62,.18);e=np.minimum(e,1-(1-k)*np.clip(np.minimum((s-lo+q)/q,(l["e"]+.1+q-s)/q),0,1))
+    rms=lambda z:np.sqrt((z**2).mean());fx=fx*e[:,None];fx*=rms(v)*10**(-9/20)/rms(fx);m=fx+v[:,None];m=np.tanh(m/abs(m).max()*1.9);sf.write(path,(m/abs(m).max()*.9).astype("f4"),R)
