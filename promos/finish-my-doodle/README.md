@@ -1,7 +1,7 @@
 # Finish My Doodle promo
 
-- `script.json`: narration and captions
-- `voice.py <workdir>`: narration (Kokoro stock voice; model files in `<workdir>/k`)
+- `script.json`, `script.en.json`: narration and captions (Urdu, English)
+- `voice.py <workdir> [en]`: narration (Kokoro stock voice; model files in `<workdir>/k`)
 - `sound.py <workdir>`: music, effects and mix
 - `film.html`, `render.js <workdir> video out.mp4`: animation (unpacked npm packages `three`, `@fontsource/montserrat`, `@fontsource/baloo-2` in `<workdir>/x`)
 

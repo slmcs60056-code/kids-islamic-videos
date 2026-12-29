@@ -1,0 +1,20 @@
+[
+{"id": "circle", "cap": "Draw a *circle* on some paper", "say": "Draw a circle on some paper,", "min": 2.13},
+{"id": "eyes", "cap": "two *eyes*, two ears", "say": "two eyes, two ears,", "min": 1.84},
+{"id": "cat", "cap": "and look... it's a *cat!*", "say": "and look... it's a cat!", "min": 1.9},
+{"id": "hungry", "cap": "But now the cat is *hungry*", "say": "But now the cat is hungry.", "bubble": "grrr…", "min": 2.27},
+{"id": "fish", "cap": "So you draw her a *fish*", "say": "So, you draw her a fish.", "min": 2.08},
+{"id": "ask", "cap": "The fish says: where's my *water?*", "say": "The fish says, where's my water?", "bubble": "water??", "min": 2.57},
+{"id": "sea", "cap": "So you draw the whole *sea*", "say": "So, you draw the whole sea.", "min": 2.17},
+{"id": "wet", "cap": "Oh, well done! Now the *cat* is soaked", "say": "Oh, well done! Now the cat is soaked!", "min": 2.5},
+{"id": "boat", "cap": "Quick, draw her a *boat!*", "say": "Quick! Draw her a boat!", "min": 1.95},
+{"id": "rain", "cap": "The boat is ready, and here comes the *rain*", "say": "The boat is ready, and here comes the rain.", "min": 2.26},
+{"id": "umbrella", "cap": "Add an *umbrella* too", "say": "Add an umbrella, too.", "min": 1.77},
+{"id": "night", "cap": "Night falls, so hang up a *moon*", "say": "Night falls, so hang up a moon.", "min": 2.11},
+{"id": "happy", "cap": "Now the cat is happy, and the *fish* is happy", "say": "Now the cat is happy, and the fish is happy.", "min": 2.82},
+{"id": "who", "cap": "But who *made* all of this?", "say": "But, who made all of this?", "min": 2.29},
+{"id": "child", "cap": "Your *child* did!", "say": "Your child did!", "min": 1.56},
+{"id": "book", "cap": "Because this is *Finish My Doodle*", "say": "Because this is, Finish My Doodle!", "min": 2.4},
+{"id": "half", "cap": "We start the drawing, your child *finishes* it", "say": "We start the drawing, your child finishes it.", "min": 3.44},
+{"id": "end", "cap": "So grab a pencil, and finish the *story!*", "say": "So grab a pencil, and finish the story!", "min": 3.02}
+]

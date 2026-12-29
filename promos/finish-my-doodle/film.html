@@ -115,7 +115,7 @@ function drawPage(t){boil=Math.floor(t*7)%4;g.globalAlpha=1;g.drawImage(grain,0,
   g.restore()}
  if(inBoat>0){if(inBoat>=.3){g.save();trace(g,sh.hull);g.fillStyle='#f3e1c4';g.globalAlpha=ez((inBoat-.3)/.5);g.fill();g.restore()}hatch(g,sh.hull,ez((t-SK.hull.b)/.5),'#c9732f',.95,4,18);if(t>SK.hull.b)for(const y of[915,970])stroke(g,poly([275,y],[850,y]),ez((t-SK.hull.b)/.5),'#8a4318',7,14);stroke(g,sh.hull,inBoat,'#8a4318',14,11)}
  g.restore();
- const hb=S('hungry')+D('hungry')*.25;bubble('gurrr…',860,330,pop(t,hb,S('fish')+.2),-130);
+ const hb=S('hungry')+D('hungry')*.25;bubble(L.hungry.bubble||'gurrr…',860,330,pop(t,hb,S('fish')+.2),-130);
  if(t<S('fish')+.2&&t>hb){}
  const drawFish=()=>{const f=fishPos(t);if(t<=SK.fish.a)return;g.save();g.translate(f.x,f.y);const dir=t>S('sea')+D('sea')*.6&&Math.cos((t-S('sea'))*1.3)<0&&!f.j?-1:1;g.scale(dir,1);g.rotate(f.r);
   const fc=ez((t-SK.tail.b)/.5);hatch(g,sh.tail,fc,'#ff8a5c',.95,5,12);hatch(g,sh.fish,fc,'#ff6a48',.95,5,13);
@@ -127,7 +127,7 @@ function drawPage(t){boil=Math.floor(t*7)%4;g.globalAlpha=1;g.drawImage(grain,0,
    g.save();trace(g,[[0,pts[0][1]],...fill]);g.globalAlpha=k?.2:.36;g.fillStyle=['#5bb6f2','#3f97df','#2f7cc8'][k];g.fill();g.clip();g.globalAlpha=.2;g.strokeStyle='#2f86d6';g.lineWidth=11;for(let x=0;x<2000;x+=26){g.beginPath();g.moveTo(x+(rnd(x)-.5)*8,yy);g.lineTo(x-520,1620);g.stroke()}g.restore();stroke(g,pts,1,k?'#3f8fd6':'#1f6fbe',k?8:13,30+k)}
   for(let i=0;i<9;i++){const q=(t*.35+rnd(i+40))%1,x=120+rnd(i+60)*960,y=lerp(1560,w.y+50,q);g.strokeStyle='#eaf6ff';g.lineWidth=5;g.globalAlpha=.8;g.beginPath();g.arc(x,y,8+rnd(i)*13,0,7);g.stroke()}g.globalAlpha=1}
  drawFish();
- bubble('paani??',840,770,pop(t,S('ask')+D('ask')*.3,S('sea')+.3),20);
+ bubble(L.ask.bubble||'paani??',840,770,pop(t,S('ask')+D('ask')*.3,S('sea')+.3),20);
  // hearts
  if(t>S('happy'))for(let i=0;i<6;i++){const q=((t-S('happy'))*.45+i/6)%1;if((t-S('happy'))*.45+i/6<1&&0)continue;const x=CX+(rnd(i+8)-.5)*560,y=560-q*430;g.save();g.translate(x+Math.sin(q*7+i)*20,y);g.globalAlpha=Math.sin(q*Math.PI)*ez((t-S('happy'))/.5);g.fillStyle='#ff4f78';const s=1.5+rnd(i);g.scale(s,s);g.beginPath();g.moveTo(0,10);g.bezierCurveTo(-24,-8,-10,-26,0,-11);g.bezierCurveTo(10,-26,24,-8,0,10);g.fill();g.restore()}
  g.globalAlpha=1;}
