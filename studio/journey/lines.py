@@ -1,5 +1,5 @@
 # (scene, language, caption, pause after, [spelling to speak]). Voice 8, slow, with room between the sentences.
-VOICE=8;PACE=dict(en=.85,ar=.8)
+VOICE=8;PACE=dict(en=.85,ar=.8)   # English only: the narrator does not speak Arabic (it stays on screen)
 L=[('hook','en','In two minutes, you will see your whole journey back to Allah.',0.8,'In two minutes, you will see your whole journey, back to Allaah.'),
 ('s1','en','One.',0.44),('s1','en','The last breath.',0.56),('s1','en','The angel of death comes.',0.48),('s1','en','And the believer hears good news.',0.4),('s1','en','Allah is pleased with you.',0.8,'Allaah is pleased with you.'),
 ('s2','en','Two.',0.44),('s2','en','The grave.',0.56),('s2','en','You hear their footsteps leave.',0.48),('s2','en','Then, three questions.',0.48),('s2','en','Who is your Lord?',0.4),('s2','en','What is your religion?',0.4),('s2','en','Who is your Prophet?',0.8),
@@ -14,5 +14,5 @@ L=[('hook','en','In two minutes, you will see your whole journey back to Allah.'
 ('s11','en','Eleven.',0.44),('s11','en','Paradise itself.',0.56),('s11','en','What no eye has seen.',0.4),('s11','en','What no ear has heard.',0.8),
 ('s12','en','Twelve.',0.44),('s12','en','And then, the greatest gift of all.',0.64),('s12','en','You see your Lord.',1.12),
 ('mercy','en','How does anyone get there?',0.48),('mercy','en','Not by deeds alone.',0.4),('mercy','en','By His mercy.',0.8),
-('inna','ar','إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ',0.56,'إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونْ','إِنَّا لِلَّاهِ، وَإِنَّا إِلَيْهِ رَاجِعُونْ','اِنَّا لِلّٰهِ وَاِنَّا اِلَيْهِ رَاجِعُون'),('inna','en','We belong to Allah, and to Him we return.',0.8,'We belong to Allaah, and to Him we return.'),
+('inna','en','We belong to Allah, and to Him we return.',1.7,'We belong to Allaah, and to Him we return.'),
 ('send','en','Send this to someone you want beside you there.',2.6)]

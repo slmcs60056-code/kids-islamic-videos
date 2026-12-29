@@ -1,4 +1,4 @@
-"""python sound.py narration.wav out.wav   a soft chime for each number, pencil strokes, quiet effects; no music, silence under the Arabic"""
+"""python sound.py narration.wav out.wav   a soft chime for each number, pencil strokes, quiet effects; no music"""
 import os,sys
 H=os.environ["FILM"]=os.path.dirname(os.path.abspath(__file__));sys.path.insert(0,H+"/..")
 from inksound import *
