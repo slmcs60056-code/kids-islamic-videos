@@ -1,0 +1,18 @@
+# (scene, language, caption, pause after, spoken form if different)
+L=[('hook','en','Why would Allah put the words of an ant in the Quran?',.45,'Why would Allah put the words of an ant in the Quraan?'),
+('surah','en','There is even a whole chapter named after the ants.',.25),('surah','ar','سُورَةُ النَّمْلِ',.5,'سُورَةُ النَّمْل.','سورة النمل.'),
+('army','en','Prophet Sulayman, peace be upon him, was marching with a huge army.',.3,'Prophet Sulaymaan, peace be upon him, was marching with a huge army.'),('army','en','Jinn, people, and birds.',.4),
+('valley','en','Then they reached a valley of ants.',.3),('valley','en','And one ant called out.',.45,'And one ant, called out.','And one ant called out.','And one aunt called out.'),('valley','en','Listen.',.7),
+('verse','ar','قَالَتْ نَمْلَةٌ يَا أَيُّهَا النَّمْلُ ادْخُلُوا مَسَاكِنَكُمْ',.45,'قَالَتْ نَمْلَةٌ يا أيها النمل ادخلوا مساكنكم.'),('verse','ar','لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ',.45,'لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهْ.','لَا يَحْطِمَنَّكُمْ سُلَيْمَانُ وَجُنُودُهُ'),('verse','ar','وَهُمْ لَا يَشْعُرُونَ',1.0,'وَهُمْ لَا يَشْعُرُونْ.'),
+('mean1','en','An ant said, "O ants, enter your dwellings,',.2),('mean2','en','that you not be crushed by Solomon and his soldiers,',.2),('mean3','en','while they perceive not."',.7),
+('first','en','Look at what she did.',.3),('first','en','She saw the danger first.',.3),('warn','en',"But she didn't just run and save herself.",.3),('warn','en','She warned everyone.',.55),
+('excuse','en','And look at how she said it.',.3),('excuse','en','"While they perceive not."',.35),('excuse','en',"She didn't call them cruel. She said they wouldn't even know.",.6),
+('scent','en','Today we know that ants really do warn each other.',.3),('scent','en','They release a scent, and the alarm spreads through the colony.',.35),
+('knock','en','Some even knock on the walls of the nest,',.15),('knock','en','and the others feel it through their legs.',.5),
+('lift','en','And that tiny body can lift many times its own weight.',.3),('lift','en','Imagine lifting a camel over your head.',.6),
+('smile','en','So what did Sulayman do?',.3,'So what did Sulaymaan do?'),('smile','en','A king with armies heard one tiny ant.',.35),('smile','en','And he smiled.',.45),('smile','en','Then he turned to Allah, and said:',.6),
+('dua','ar','رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ',.8),('dua','en','"My Lord, enable me to be grateful for Your favor."',.7),
+('nest','en','Prophet Muhammad, peace be upon him, told us about another prophet.',.3),('nest','en','An ant bit him, and he had the whole nest burned.',.4),('nation','en','Allah revealed to him:',.3,'Allaah revealed to him:'),('nation','en','"One ant bit you, and you destroyed one of the nations that glorify Allah."',.8),
+('tasbih','en','A nation. Under your feet, right now, they are glorifying Allah.',.7),
+('why','en','So why put the words of an ant in the Quran?',.4,'So why put the words of an ant in the Quraan?'),('small','en','Because no voice is too small for Allah to hear.',.5,'Because no voice is too small for Allaah to hear.'),('you','en','If He heard her, He hears you too.',.8),
+('send','en','Send this to someone who feels small today.',2.6)]

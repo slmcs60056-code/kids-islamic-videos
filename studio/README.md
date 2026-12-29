@@ -20,4 +20,6 @@ Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppi
 
 `prophets/` is a second film in the dots of light style: `FILM=prophets node studio/quranfacts/render.js <frames dir>`, then `python studio/prophets/sound.py <out.wav>`. Shared sounds are in `lightsound.py`.
 
-`ant/` is an inked cartoon with word by word captions, in English and Arabic (one Supertonic 3 voice): `voice.py` records and checks the lines and writes `data.json`, `FILM=ant node studio/quranfacts/render.js <frames dir>` draws it, `ant/sound.py` makes the effects.
+`ant/` is an inked cartoon with word by word captions, in English and Arabic (one Supertonic 3 voice): `tell.py ant` records and checks `lines.py` and writes `data.json`, `FILM=ant node studio/quranfacts/render.js <frames dir>` draws it, `ant/sound.py` makes the effects.
+
+`elephant/` is the same cartoon style in Hindi/Urdu with Roman Urdu captions. Shared parts: `ink.js` (drawing and captions), `inksound.py` (effects), `tell.py` (one narrator for English, Arabic and Hindi/Urdu; each film's script is its `lines.py`).

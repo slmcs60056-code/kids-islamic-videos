@@ -116,3 +116,18 @@ Sources: Quran 27:17-19 and 17:44 (Saheeh International, parts of the verses). S
 
 **TikTok**
 An ant spoke, and Allah put her words in the Quran 🐜🤍 #Quran #IslamicStories #ProphetSulayman #MuslimTok
+
+## 09 Haathi aur Kaaba (Urdu/Hindi)
+
+**Instagram**
+Ek fauj haathi lekar Kaaba ko giraane aayi. Aur Allah ne us ke muqable mein chhote chhote parinde bheje. 🐘🕊️
+
+Abdul Muttalib ne Abraha se sirf apne oont maange aur kaha: "Oonton ka maalik main hoon. Aur is ghar ka bhi ek Maalik hai. Woh khud is ki hifazat karega."
+
+Mushkil kitni bhi bari ho, Allah us se bara hai. Yeh us ko bhejo jo aaj kisi mushkil mein hai 🤍
+
+Sources: Surah Al-Fil 105:3-5. Sahih Muslim 1355 (Allah ne haathi ko Makkah se roka). Baaqi tafseel Tafsir Ibn Kathir (Surah Al-Fil) aur Seerah Ibn Ishaq ki riwayaat se hai.
+#SurahFil #IslamicHistory #IslamicWaqia #Urdu #Hindi #Kaaba
+
+**TikTok**
+Haathiyon ki fauj aur chhote parinde 🐘🕊️ Surah Al-Fil ka waqia #IslamicWaqia #SurahFil #Urdu #Hindi #IslamicHistory
