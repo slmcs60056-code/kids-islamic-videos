@@ -131,3 +131,23 @@ Sources: Surah Al-Fil 105:3-5. Sahih Muslim 1355 (Allah ne haathi ko Makkah se r
 
 **TikTok**
 Haathiyon ki fauj aur chhote parinde 🐘🕊️ Surah Al-Fil ka waqia #IslamicWaqia #SurahFil #Urdu #Hindi #IslamicHistory
+
+## 10 The verse that is a circle (Ayatul Kursi)
+
+**Instagram**
+Ayatul Kursi is built like a circle. Once you see it, you will never read it the same way again. ✨
+
+It has nine parts:
+1 and 9: two of His names
+2 and 8: He never sleeps, He never tires
+3 and 7: the heavens and the earth
+4 and 6: no one, "except" as He allows
+And 5 stands alone in the middle: "He knows what is before them and what is behind them."
+
+Read it tonight before you sleep, and send this to someone who reads it every night 🤍
+
+Sources: Quran 2:255, 21:33, 74:3, 2:143, 3:154, 48:29, 29:48, 4:82. Greatest verse: Abu Dawud 1460. Guard until morning: Sahih al-Bukhari 5010. Verse numbers follow the common (Hafs) mushaf. The ring and the letter patterns are things readers have noticed, not a hadith. "Reads the same backwards" is about the written letters only, without vowel marks. Never recite the Quran backwards.
+#AyatulKursi #Quran #QuranFacts #Islam #Muslim
+
+**TikTok**
+Ayatul Kursi is a circle, and once you see it you can't unsee it ✨ #AyatulKursi #Quran #QuranFacts #Islam #Muslim
