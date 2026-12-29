@@ -19,3 +19,5 @@ Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppi
 `camel/model.js` sculpts the camel (bones, muscles, hump, skin), `camel/scene.js` is the film. `bash studio/camel/render.sh <three package dir> <frames dir>`, then `make.sh camel desert <work dir> <frames dir> <out.mp4>`.
 
 `prophets/` is a second film in the dots of light style: `FILM=prophets node studio/quranfacts/render.js <frames dir>`, then `python studio/prophets/sound.py <out.wav>`. Shared sounds are in `lightsound.py`.
+
+`ant/` is an inked cartoon with word by word captions, in English and Arabic (one Supertonic 3 voice): `voice.py` records and checks the lines and writes `data.json`, `FILM=ant node studio/quranfacts/render.js <frames dir>` draws it, `ant/sound.py` makes the effects.

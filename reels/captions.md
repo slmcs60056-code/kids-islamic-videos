@@ -99,3 +99,20 @@ Sources: Quran 2:33, 11:46, 37:104, 20:11, 38:26, 19:7, 19:12, 3:55, 94:4. Sahih
 
 **TikTok**
 Allah called the prophets by their names. Except one 🤍 wait for the end #ProphetMuhammad #Quran #IslamicReminder #MuslimTok
+
+## 08 The ant that spoke
+
+**Instagram**
+Why would Allah put the words of an ant in the Quran? 🐜
+
+A huge army was coming, and one ant called out: "O ants, enter your dwellings, that you not be crushed by Solomon and his soldiers while they perceive not."
+
+She saw the danger first. She warned everyone. And she even excused the ones who scared her: they wouldn't even know.
+
+If Allah heard her, He hears you too. Send this to someone who feels small today 🤍
+
+Sources: Quran 27:17-19 and 17:44 (Saheeh International, parts of the verses). Sahih Muslim 2241. The lessons drawn from her words are reflections, not part of the verse.
+#Quran #ProphetSulayman #IslamicStories #IslamicReminder #Muslim
+
+**TikTok**
+An ant spoke, and Allah put her words in the Quran 🐜🤍 #Quran #IslamicStories #ProphetSulayman #MuslimTok
