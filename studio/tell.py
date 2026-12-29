@@ -4,7 +4,7 @@ Each line is recorded a few times; the take that the listening model understands
 import sys,os,re,json,glob,pickle,hashlib,difflib,subprocess,numpy as np,soundfile as sf,sherpa_onnx as so
 from multiprocessing import Pool
 FILM,OUT,M=sys.argv[1:4];SR=44100;H=os.path.dirname(os.path.abspath(__file__))
-sys.path.insert(0,H+'/'+FILM);from lines import L
+sys.path.insert(0,H+'/'+FILM);import lines as LS;from lines import L;SID=getattr(LS,'VOICE',9);PACE=getattr(LS,'PACE',{})   # a film can choose another voice and speed
 EQ={'koran':'quran','kuran':'quran','favour':'favor','sora':'surah','sura':'surah','sorah':'surah','gin':'jinn','sulaiman':'sulayman','soleiman':'sulayman'}
 def norm(w): w=re.sub('[^a-z]','',w.lower());return EQ.get(w,w)
 def arn(s): return re.sub('[^ء-ي]','',re.sub('[أإآٱ]','ا',s).replace('ى','ي').replace('ة','ه'))
@@ -21,10 +21,10 @@ def init():
 def hear(m,x):
     s=m.create_stream();m is U and s.set_option('max_tokens_per_second','30');x=np.concatenate([np.zeros(11025),x,np.zeros(11025)]);y=np.interp(np.arange(0,len(x),SR/16000),np.arange(len(x)),np.convolve(x,np.hanning(5)/np.hanning(5).sum(),'same'));s.accept_waveform(16000,y.astype('f4'));m.decode_stream(s);return s.result
 def take(i,seed):
-    _,lang,cap,_,*sp=L[i];sp=sp[1:] if lang=='hi' else sp;q=so.GenerationConfig();q.sid=9;q.num_steps=(10,12,14)[seed%3];q.speed=dict(en=.95,ar=.85,hi=.93)[lang]+.02*(seed%4);q.extra={'lang':lang};a=T.generate(sp[seed%len(sp)] if sp else cap,q);x=np.array(a.samples)
+    _,lang,cap,_,*sp=L[i];sp=sp[1:] if lang=='hi' else sp;q=so.GenerationConfig();q.sid=SID;q.num_steps=(10,12,14)[seed%3];q.speed={**dict(en=.95,ar=.85,hi=.93),**PACE}[lang]+.02*(seed%4);q.extra={'lang':lang};a=T.generate(sp[seed%len(sp)] if sp else cap,q);x=np.array(a.samples)
     k=np.where(abs(x)>.02*abs(x).max())[0];x=x[max(0,k[0]-1300):k[-1]+4500].copy();x/=np.sqrt((x[abs(x)>.02*abs(x).max()]**2).mean())/.08;x[:400]*=np.linspace(0,1,400);x[-2500:]*=np.linspace(1,0,2500);return x
 def job(i):
-    _,lang,cap,*_=L[i];best=None;key='takes/'+hashlib.md5(repr(L[i]).encode()).hexdigest()
+    _,lang,cap,*_=L[i];best=None;key='takes/'+hashlib.md5((repr(L[i])+(f'{SID}{PACE}' if SID!=9 or PACE else '')).encode()).hexdigest()
     if os.path.exists(key): return (i,)+pickle.load(open(key,'rb'))
     for seed in range(8 if lang=='ar' else 4):
         x=take(i,seed)

@@ -171,3 +171,31 @@ Sources: Sahih al-Bukhari 6406 aur 6405. Quran 13:28.
 
 **TikTok**
 Sirf do kalme, tarazu mein bohat bhaari ✨ Aaj ke 100 abhi shuru kijiye #Zikr #SubhanAllah #Urdu #IslamicReminder #DailyZikr
+
+## 12 Your journey back to Allah
+
+**Instagram**
+In two minutes, you will see your whole journey back to Allah. 🤍
+
+1. The last breath
+2. The grave
+3. The barrier
+4. The horn
+5. The gathering
+6. The book
+7. The scale
+8. The fountain of the Prophet ﷺ
+9. The bridge
+10. The gates of Paradise
+11. Paradise
+12. The greatest gift of all
+
+And how does anyone get there? By His mercy.
+
+Send this to someone you want beside you there.
+
+Sources: Quran 32:11, 23:100, 39:68, 70:4, 17:13, 69:19, 21:47, 39:73, 75:22-23, 2:156. Sahih al-Bukhari 6507, 6527, 660, 6579, 7439, 3244, 5673. Sahih Muslim 181. Abu Dawud 4753. Scholars differ on the order of some steps. At the first blast of the horn, all fall "except whom Allah wills" (39:68).
+#Akhirah #Islam #IslamicReminder #Jannah #Quran
+
+**TikTok**
+Your whole journey back to Allah, in 12 steps 🤍 Wait for number 12 #Akhirah #Islam #Jannah #IslamicReminder #Quran

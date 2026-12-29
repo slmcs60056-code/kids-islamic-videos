@@ -27,3 +27,5 @@ Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppi
 `ring/` (Ayatul Kursi) is the dots of light style with the `tell.py` narrator. It uses the shared kit `light.js`: `tell.py ring`, `FILM=ring node studio/quranfacts/render.js <frames dir>`, `python studio/ring/sound.py <narration.wav> <mix.wav>`.
 
 `zikr/` is the same light style in Urdu, made with the same steps as `ring/`. Avoid Urdu words that start with "z" in `lines.py`: the narrator says them as "j".
+
+`journey/` is the sketch style: cream paper, numbered steps, drawings that draw themselves (`sketch.js`; a film starts with `// kit: sketch`). Its `lines.py` sets `VOICE` and `PACE` for a slower narrator. Steps are the same as for `elephant/`. Font: Noto Serif (SIL Open Font Licence).
