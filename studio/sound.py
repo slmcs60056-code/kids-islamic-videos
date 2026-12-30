@@ -1,5 +1,5 @@
 """python sound.py narration48.wav timing.js pops.json|- out.wav mood     Voice with quiet sound effects. No music.
-mood: fire | birds | none | bee | desert"""
+mood: fire | birds | none | bee | desert | fly | cave"""
 import json, os, re, sys
 js = open(sys.argv[2]).read(); get = lambda k: json.loads(re.search(rf"const {k}=(.*);", js)[1])
 END = get("END"); os.environ["FILM_SECONDS"] = str(round(END*30)/30); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -64,6 +64,24 @@ if mood == 'desert':
     swoosh(say("reveal", "camel")-.95, 1.3, 400, 3800, .05, .6, -.6)
     for i, m in enumerate((69, 76, 81, 88)): add(fx, say("reveal", "allah")+.05+i*.12, bell(m, 2.6), .035)
     for i in range(int((END-at["quran"]-.5)/.42)): add(fx, at["quran"]+.2+i*.42, step(), .02, .3*(-1)**i)
+if mood == 'fly':                                                 # soft buzzing whenever the fly is on the wing
+    buzz(say("hook", "fly")-.8, say("hook", "toy")-.1, .03, 205); buzz(say("hook", "real")-.3, nx["hook"], .02, 205); buzz(say("mars", "challenge")-.1, nx["mars"], .024, 205); buzz(say("inside", "wings")-.1, nx["inside"], .03, 205)
+    buzz(say("steal", "takes")-1.7, nx["steal"], .02, 205); buzz(say("sugar", "gone")-.1, nx["sugar"], .034, 215); buzz(at["us"], say("us", "ask")-.1, .008, 205); buzz(at["last"]+.2, at["last"]+2.4, .016, 205)
+    add(fx, say("hook", "toy")+.2, thud(), .2); add(fx, say("steal", "back"), thud(), .3); add(fx, say("sugar", "chew"), tap(), .12)
+    for t in np.arange(say("sugar", "drips"), say("sugar", "drinks")+.8, .17): add(fx, t+rng.uniform(0, .08), drop(), .05*rng.uniform(.4, 1), rng.uniform(-.3, .3))
+    for k in ("asks", "asked"): add(fx, say("weak", k), thud(), .2)
+    for i, m in enumerate((69, 76, 81, 88)): add(fx, say("us", "allah")+.05+i*.12, bell(m, 2.6), .03)
+if mood == 'cave':                                                # night air in the cave, slow drops, a sleeping dog
+    def air(a, b, g): m = int((b-a)*SR); t = np.arange(m)/SR; bed(a, b, band(m, 90, 420)*(.7+.3*np.sin(2*np.pi*.17*t)), g, .8)
+    air(0, nx["wake"], .022); air(at["both"], END, .016)
+    for t in np.arange(1, nx["wake"], 1.9): add(fx, t+rng.uniform(0, .8), drop(), .05*rng.uniform(.4, 1), rng.uniform(-.6, .6))
+    add(fx, say("hook", "nine"), thud(), .3); add(fx, say("hook", "nine", 1), bell(76, 2), .03)
+    for i in range(9): add(fx, say("who", "left")+i*.28, tap(), .05, -.4+i*.09)
+    flock(at["sun"]+.2, nx["sun"], 0, 5, .02)
+    for a, b in ((say("sleep", "centuries")-.6, say("sleep", "centuries")+.7), (say("nine", "count"), say("nine", "sun")+.4), (say("nine", "count", 1), say("nine", "moon")+.5)):
+        for t in np.arange(a, b, .09): add(fx, t, tick(1300), .035)
+    for i, m in enumerate((76, 81, 88)): add(fx, say("nine", "nine")+.05+i*.13, bell(m, 2.4), .035)
+    for i, m in enumerate((69, 76, 81)): add(fx, say("us", "care")+.05+i*.13, bell(m, 2.6), .03)
 v = sf.read(sys.argv[1])[0]; v = v[:N] if len(v) >= N else np.pad(v, (0, N-len(v)))
 AY = get("AYAH"); gate = np.ones(N)                               # quieter effects while the verse is read
 spans = [(a, b) for a, b, *_ in AY] or ([(say("quran", "from")-.3, say("quran", "people")+.8)] if "quran" in at and mood == 'bee' else [(say("quran", "do")-.2, nx["quran"]-1.2)] if mood == 'desert' else [])

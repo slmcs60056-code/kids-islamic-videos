@@ -237,3 +237,47 @@ Sources: Quran 12:3, 4, 9, 18, 23, 28, 30, 35, 43, 50, 51, 56, 91, 96, 100. The 
 
 **TikTok**
 Surah Yusuf has a hidden shape, and the middle verse will give you chills #SurahYusuf #Quran #Islam #Subhanallah #Iman
+
+## 15 Can you make one fly?
+
+**Instagram**
+Can you make a fly? Not a toy. A real, living one. 🪰
+
+We sent robots to Mars. But the Quran gave a challenge that still stands: those you call upon besides Allah "will never create a fly, even if they gathered together for it."
+
+Then it gets stranger. "If the fly takes something from them, they cannot get it back." A housefly can't chew. It drips saliva on your sugar, melts it, and drinks it.
+
+So why do we run to people first? Ask the One who made it.
+
+Send this to someone who needs to ask Allah today.
+
+Sources: Quran 22:73 (meaning). Housefly facts: University of Wisconsin-Milwaukee Field Station; HowStuffWorks (wing beats: about 200 to 300 a second). The verse is about the weakness of false gods; how a fly eats is a reflection on it, not the verse's explanation.
+#Quran #Islam #IslamicReminder #Tawhid #QuranFacts
+
+**TikTok**
+The Quran's tiny challenge nobody has ever beaten 🪰 Wait for the sugar part. #Quran #Islam #QuranFacts #IslamicReminder #Iman
+
+**Cover:** `covers/15-fly.jpg`
+
+## 16 They slept 300 years. Why + 9?
+
+**Instagram**
+"They remained in their cave three hundred years, and added nine." Why say it like that? 🌙
+
+A group of young believers left everything for Allah and hid in a cave. He put them to sleep, turned them right and left, and even the sun leaned away from their door. Their dog lay at the entrance, paws stretched out.
+
+They woke up and guessed: a day, or part of a day.
+
+Now count 300 years by the sun. The same time by the moon is 309.
+
+What did you leave for Him? He took care of them even while they slept.
+
+Send this to someone who gave something up for Allah.
+
+Sources: Quran 18:10-26. The sun and moon explanation of the nine is in Tafsir Ibn Kathir and Tafsir al-Jalalayn on 18:25 (300 solar years = 309.2 lunar years). Another early view, from Qatadah, is that the number was what people were saying. Allah knows best (18:26).
+#SurahKahf #Quran #Islam #QuranFacts #IslamicReminder
+
+**TikTok**
+Why does the Quran say 300 years... and then add 9? 🌙 The answer is in the sky. #SurahKahf #Quran #Islam #QuranFacts #Iman
+
+**Cover:** `covers/16-cave.jpg`

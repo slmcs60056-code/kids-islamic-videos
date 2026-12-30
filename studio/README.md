@@ -33,3 +33,5 @@ Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppi
 `ocean/` uses the `light` kit. `heavy.py` checks how "Allah" is said: `tell.py` records many takes of those lines and keeps the one closest to Arabic reciters.
 
 `yusuf/` uses `ridge.js`: a 3D land drawn only with white lines, which can fold (`// kit: ridge`). Its narrator is a Kokoro voice named in `lines.py`; words in `{..}` are exact phonemes, used for Arabic names. Font: Space Mono (SIL Open Font Licence).
+
+`fly/` and `cave/` are parchment stories like `birds/` (moods `fly` and `cave` in `sound.py`). `node cover.js <name> <out.jpg>` makes the still cover for the page grid; each `film.js` has its own `COVER`.
