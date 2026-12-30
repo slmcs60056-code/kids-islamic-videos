@@ -218,3 +218,22 @@ Sources: Quran 24:35, 24:40. Sahih al-Bukhari 6316. NOAA Ocean Explorer (light i
 
 **TikTok**
 There is a place on Earth where you can't see your own hand. The Quran described it 🌊 Wait for the name of the surah. #Quran #Islam #Ocean #Science #Iman
+
+## 14 Surah Yusuf, the shape of the story
+
+**Instagram**
+Allah calls it the best of stories. And there is a shape hidden inside it. 🤍
+
+The story goes down, step by step: a dream, a plot, a temptation, the women, prison. Then it climbs back up through the same steps, in reverse.
+
+And the surah has 111 verses. The one in the exact middle, verse 56: "And so We established Yusuf in the land."
+
+If you are at the bottom today, you are not at the end. You are in the middle of your story.
+
+Send this to someone who needs to hear that.
+
+Sources: Quran 12:3, 4, 9, 18, 23, 28, 30, 35, 43, 50, 51, 56, 91, 96, 100. The mirror structure is studied by J. A. Qureshi; scholars map it in slightly different ways. Verse count as in the common (Kufan) numbering.
+#SurahYusuf #Quran #Islam #Subhanallah #IslamicReminder
+
+**TikTok**
+Surah Yusuf has a hidden shape, and the middle verse will give you chills #SurahYusuf #Quran #Islam #Subhanallah #Iman

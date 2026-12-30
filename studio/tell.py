@@ -11,10 +11,16 @@ def norm(w): w=re.sub('[^a-z]','',w.lower());return EQ.get(w,w)
 def arn(s): return re.sub('[^ء-ي]','',re.sub('[أإآٱ]','ا',s).replace('ى','ي').replace('ة','ه'))
 def urn(s): return re.sub('[^ء-ۿ]','',re.sub('[\u064b-\u0670۔،؟]','',s).replace('ك','ک').replace('ي','ی').replace('ں','ن').replace('ئ','ی').replace('ۂ','ہ').replace('ھ','ہ').replace('ة','ہ').replace('أ','ا').replace('آ','ا'))
 syl=lambda w:9 if w=='ﷺ' else len(re.findall('[aeiou]+',w.lower()))+.25*len(w)/3+(.7 if w[-1] in ',.?!:' else 0)
+KO=isinstance(SID,str)   # (lines with exact phonemes are said a little slower)
+# a voice given by name is a Kokoro voice (model/ beside asr/); its {..} are exact phonemes
+def kokoro(say,speed):
+    p=' '.join(z[1:-1] if z[0]=='{' else T.tokenizer.phonemize(z.strip(),'en-us') for z in re.findall(r'\{[^}]*\}|[^{}]+',say) if z.strip());p=re.sub(r' +([,.?!])',r'\1',p)
+    x,r=T.create(p,voice=SID,speed=speed,is_phonemes=True);return np.interp(np.arange(int(len(x)*SR/r))*r/SR,np.arange(len(x)),x)
 def init():
     global T,R,W,U
     d=glob.glob(M+'/sherpa-onnx-supertonic-3*/')[0];g=lambda n:(glob.glob(d+n) or [''])[0]
-    T=so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(supertonic=so.OfflineTtsSupertonicModelConfig(duration_predictor=g('duration*.onnx'),text_encoder=g('text_enc*.onnx'),vector_estimator=g('vector*.onnx'),vocoder=g('vocoder*.onnx'),tts_json=g('tts.json'),unicode_indexer=g('unicode*'),voice_style=g('voice*')),num_threads=1)))
+    if KO: from kokoro_onnx import Kokoro;T=Kokoro(glob.glob('model/*.onnx')[0],glob.glob('model/*voices*')[0])
+    else: T=so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(supertonic=so.OfflineTtsSupertonicModelConfig(duration_predictor=g('duration*.onnx'),text_encoder=g('text_enc*.onnx'),vector_estimator=g('vector*.onnx'),vocoder=g('vocoder*.onnx'),tts_json=g('tts.json'),unicode_indexer=g('unicode*'),voice_style=g('voice*')),num_threads=1)))
     d=glob.glob('asr/*/')[0];q=lambda n:sorted(glob.glob(d+n+'*.onnx'),key=lambda f:'int8' in f)[0]
     R=so.OfflineRecognizer.from_transducer(q('encoder'),q('decoder'),q('joiner'),d+'tokens.txt',num_threads=1)
     w=M+'/sherpa-onnx-whisper-small/small-';W=so.OfflineRecognizer.from_whisper(encoder=w+'encoder.int8.onnx',decoder=w+'decoder.int8.onnx',tokens=w+'tokens.txt',language='ar',num_threads=1)
@@ -22,11 +28,11 @@ def init():
 def hear(m,x):
     s=m.create_stream();m is U and s.set_option('max_tokens_per_second','30');x=np.concatenate([np.zeros(11025),x,np.zeros(11025)]);y=np.interp(np.arange(0,len(x),SR/16000),np.arange(len(x)),np.convolve(x,np.hanning(5)/np.hanning(5).sum(),'same'));s.accept_waveform(16000,y.astype('f4'));m.decode_stream(s);return s.result
 def take(i,seed):
-    _,lang,cap,_,*sp=L[i];sp=sp[1:] if lang=='hi' else sp;q=so.GenerationConfig();q.sid=SID;q.num_steps=(10,12,14)[seed%3];q.speed={**dict(en=.95,ar=.85,hi=.93),**PACE}[lang]+.02*(seed%4);q.extra={'lang':lang};say=sp[seed%len(sp)] if sp else cap
+    _,lang,cap,_,*sp=L[i];sp=sp[1:] if lang=='hi' else sp;q=so.GenerationConfig();q.sid=0 if KO else SID;q.num_steps=(10,12,14)[seed%3];q.speed={**dict(en=.95,ar=.85,hi=.93),**PACE}[lang]+.02*(seed%4);q.extra={'lang':lang};say=sp[seed%len(sp)] if sp else cap
     if god(i): say=re.sub('All(aa|a)h',heavy.SPELL[seed%len(heavy.SPELL)],say);q.num_steps=12+seed//6
-    a=T.generate(say,q);x=np.array(a.samples)
+    x=kokoro(say,q.speed*(.86 if '{' in say else 1)) if KO else np.array(T.generate(say,q).samples)
     k=np.where(abs(x)>.02*abs(x).max())[0];x=x[max(0,k[0]-1300):k[-1]+4500].copy();x/=np.sqrt((x[abs(x)>.02*abs(x).max()]**2).mean())/.08;x[:400]*=np.linspace(0,1,400);x[-2500:]*=np.linspace(1,0,2500);return x
-god=lambda i:L[i][1]=='en' and 'Allah' in L[i][2]   # these lines get many takes, and the most Arabic "Allah" wins
+god=lambda i:not KO and L[i][1]=='en' and 'Allah' in L[i][2]   # these lines get many takes, and the most Arabic "Allah" wins
 def job(i):
     _,lang,cap,*_=L[i];best=None;key='takes/'+hashlib.md5((repr(L[i])+(f'{SID}{PACE}' if SID!=9 or PACE else '')+('heavy' if god(i) else '')).encode()).hexdigest()
     if os.path.exists(key): return (i,)+pickle.load(open(key,'rb'))

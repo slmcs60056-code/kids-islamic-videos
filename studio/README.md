@@ -31,3 +31,5 @@ Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppi
 `journey/` is the sketch style: cream paper, numbered steps, drawings that draw themselves (`sketch.js`; a film starts with `// kit: sketch`). Its `lines.py` sets `VOICE` and `PACE` for a slower narrator. Steps are the same as for `elephant/`. Font: Noto Serif (SIL Open Font Licence).
 
 `ocean/` uses the `light` kit. `heavy.py` checks how "Allah" is said: `tell.py` records many takes of those lines and keeps the one closest to Arabic reciters.
+
+`yusuf/` uses `ridge.js`: a 3D land drawn only with white lines, which can fold (`// kit: ridge`). Its narrator is a Kokoro voice named in `lines.py`; words in `{..}` are exact phonemes, used for Arabic names. Font: Space Mono (SIL Open Font Licence).
