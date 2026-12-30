@@ -199,3 +199,22 @@ Sources: Quran 32:11, 23:100, 39:68, 70:4, 17:13, 69:19, 21:47, 39:73, 75:22-23,
 
 **TikTok**
 Your whole journey back to Allah, in 12 steps 🤍 Wait for number 12 #Akhirah #Islam #Jannah #IslamicReminder #Quran
+
+## 13 The darkest place on Earth
+
+**Instagram**
+Hold your hand in front of your face. There is a place on Earth where you could not see it. 🌊
+
+The Quran describes it: darkness in a deep sea, covered by waves, above them waves, above them clouds. "If he puts out his hand, he can hardly see it." (24:40)
+
+But the verse is not a lesson about the sea. It is a picture of a life without Allah's light. And the surah it is in? The Light.
+
+Tonight, in the dark, ask Him: "O Allah, place light in my heart."
+
+Send this to someone who needs light today.
+
+Sources: Quran 24:35, 24:40. Sahih al-Bukhari 6316. NOAA Ocean Explorer (light in the ocean). Alford et al., Nature, 2015 (waves inside the ocean). Ekman, 1904 (dead water). Martini and Haddock, 2017 (animals that glow). Reading "waves, above them waves" as waves inside the sea is a modern reading; earlier scholars explained it as wave after wave.
+#Quran #Islam #Ocean #Science #IslamicReminder
+
+**TikTok**
+There is a place on Earth where you can't see your own hand. The Quran described it 🌊 Wait for the name of the surah. #Quran #Islam #Ocean #Science #Iman

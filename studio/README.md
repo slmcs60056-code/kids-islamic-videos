@@ -29,3 +29,5 @@ Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppi
 `zikr/` is the same light style in Urdu, made with the same steps as `ring/`. Avoid Urdu words that start with "z" in `lines.py`: the narrator says them as "j".
 
 `journey/` is the sketch style: cream paper, numbered steps, drawings that draw themselves (`sketch.js`; a film starts with `// kit: sketch`). Its `lines.py` sets `VOICE` and `PACE` for a slower narrator. Steps are the same as for `elephant/`. Font: Noto Serif (SIL Open Font Licence).
+
+`ocean/` uses the `light` kit. `heavy.py` checks how "Allah" is said: `tell.py` records many takes of those lines and keeps the one closest to Arabic reciters.
