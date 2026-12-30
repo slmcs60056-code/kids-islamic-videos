@@ -1,5 +1,5 @@
 """python sound.py narration48.wav timing.js pops.json|- out.wav mood     Voice with quiet sound effects. No music.
-mood: fire | birds | none | bee | desert | fly | cave | women"""
+mood: fire | birds | none | bee | desert | fly | cave | women | lunch | jinn | crow"""
 import json, os, re, sys
 js = open(sys.argv[2]).read(); get = lambda k: json.loads(re.search(rf"const {k}=(.*);", js)[1])
 END = get("END"); os.environ["FILM_SECONDS"] = str(round(END*30)/30); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -96,6 +96,35 @@ if mood == 'women':                                               # evening air,
     for k, w in (("hook", "climb"), ("heard", "allah"), ("heard", "quran"), ("fatimah", "seat"), ("sweep", "prayed"), ("best", "women"), ("us", "daughter")):
         for i, m in enumerate((69, 76, 81)): add(fx, say(k, w)+.05+i*.13, bell(m, 2.4), .026)
     flock(at["best"]+.2, nx["best"], 0, 5, .018)
+if mood in ('lunch', 'jinn', 'crow'):
+    def air(a, b, g, lo=110, hi=480): m = int((b-a)*SR); t = np.arange(m)/SR; bed(a, b, band(m, lo, hi)*(.7+.3*np.sin(2*np.pi*.19*t)), g, .8)
+    def chord(t, g=.028, ms=(69, 76, 81)):
+        for i, m in enumerate(ms): add(fx, t+.05+i*.13, bell(m, 2.4), g)
+    def caw(f=1.): t = tt(.3); p = 2*np.pi*np.cumsum(f*(470+90*np.sin(np.pi*t/.3)))/SR; return (np.sign(np.sin(p))*.5+np.sin(2*p))*(.6+.4*np.sin(2*np.pi*68*t))*np.sin(np.pi*t/.3)**.6
+    def clack(): t = tt(.07); return np.sin(2*np.pi*rng.uniform(900, 1700)*t)*np.exp(-t*70)
+    add(fx, .05, thud(), .2)
+if mood == 'lunch':
+    air(at['town'], nx['donkey'], .022)
+    for a, b in ((.25, say('ask', 'hundred')+.3), (say('sleep', 'died')+.3, say('sleep', 'back')-.4)):
+        for i, t in enumerate(np.arange(a, b, .11)): add(fx, t, tick(1100 if i % 2 else 1450), .035)
+    chord(say('sleep', 'back')); add(fx, say('howlong', 'hundred')-.3, thud(), .3); chord(say('food', 'not')); add(fx, say('donkey', 'bones'), thud(), .28)
+    for i in range(16): add(fx, say('donkey', 'bones')-.2+i*.05, clack(), .03, rng.uniform(-.5, .5))
+    r = say('ayah', 'raise')
+    for i in range(20): add(fx, r-.2+i*.085, clack(), .035, rng.uniform(-.6, .6))
+    for i, t in enumerate(np.arange(at['same'], nx['same']-.3, .5)): add(fx, t, tick(900 if i % 2 else 1200), .03)
+    chord(say('know', 'allah')); chord(say('us', 'back', 1), ms=(72, 76, 79, 84))
+if mood == 'jinn':
+    for a, b, g in ((say('ask', 'jinn')-.3, nx['ask'], .03), (say('both', 'jinn'), nx['both'], .026), (at['story'], nx['answer'], .018)): air(a, b, g, 200, 900)
+    for i in range(31): add(fx, .25+i*(say('ask', 'thirty')-.05)/31, popp(300+16*i), .03, -.5+i/31); add(fx, say('surah', 'keeps')-.5+i*.075, popp(300+16*i), .028, -.5+i/31)
+    chord(say('ask', 'better')); add(fx, say('both', 'both'), thud(), .22); chord(say('answer', 'lord')); chord(say('answer', 'praise'), ms=(72, 76, 79, 84)); chord(say('why', 'forget'))
+if mood == 'crow':
+    for t in (.12, .55, say('ayah', 'crow')-.7, say('ayah', 'crow')-.25, say('sci', 'crows')-.1, say('sci', 'gather')+.4, say('sci', 'gather')+.95, at['last']+.7): add(fx, t, caw(rng.uniform(.9, 1.12)), .03, rng.uniform(-.4, .4))
+    for a, b in ((.4, say('ask', 'quran')-.3), (say('ayah', 'digging'), nx['ayah']-.8)):
+        for t in np.arange(a, b, .31): add(fx, t, flap(), .055, .2)
+    fire(say('envy', 'envy'), nx['envy'], .03); air(at['dark'], nx['dark'], .03); add(fx, say('dark', 'killed'), thud(), .34); chord(say('calm', 'not')); add(fx, say('two', 'accepted'), bell(81, 2.2), .035)
+    m = int((nx['regret']-at['regret'])*SR); bed(at['regret'], nx['regret'], band(m, 1200, 6000), .012, .6); add(fx, say('regret', 'regret'), thud(), .24)
+    for i in range(9): add(fx, say('sci', 'gather')-.4+i*.13, flap(), .035, -.4+i*.1)
+    chord(say('do', 'allah'), ms=(72, 76, 79, 84)); flock(at['do'], nx['do'], 0, 4, .016)
 v = sf.read(sys.argv[1])[0]; v = v[:N] if len(v) >= N else np.pad(v, (0, N-len(v)))
 AY = get("AYAH"); gate = np.ones(N)                               # quieter effects while the verse is read
 spans = [(a, b) for a, b, *_ in AY] or ([(say("quran", "from")-.3, say("quran", "people")+.8)] if "quran" in at and mood == 'bee' else [(say("quran", "do")-.2, nx["quran"]-1.2)] if mood == 'desert' else [])

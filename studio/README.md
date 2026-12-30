@@ -34,4 +34,4 @@ Quran text: Tanzil Uthmani. Fonts: Patrick Hand, EB Garamond, Amiri Quran, Poppi
 
 `yusuf/` uses `ridge.js`: a 3D land drawn only with white lines, which can fold (`// kit: ridge`). Its narrator is a Kokoro voice named in `lines.py`; words in `{..}` are exact phonemes, used for Arabic names. Font: Space Mono (SIL Open Font Licence).
 
-`fly/` and `cave/` are parchment stories like `birds/` (moods `fly` and `cave`; `women/` is another, mood `women` in `sound.py`). `node cover.js <name> <out.jpg>` makes the still cover for the page grid; each `film.js` has its own `COVER`.
+`fly/` and `cave/` are parchment stories like `birds/` (moods `fly` and `cave`; `women/`, `lunch/`, `jinn/` and `crow/` are others, each with a mood of the same name in `sound.py`). `node cover.js <name> <out.jpg>` makes the still cover for the page grid; each `film.js` has its own `COVER`.

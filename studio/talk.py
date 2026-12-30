@@ -6,7 +6,7 @@ from narrator import *
 import narrator
 FIX = [(r"ˈɪbɹæhɪm|ˈɪbɹəhɪm|ˈɪbɹəhˌɪm|ɪbɹˈɑːhɪm|ˈiːbɹəhˌɪm|ɪbɹˈɑːhiːm|ˈɪbɹəhˌiːm|ɪbɹəhˈɪm", "ˌɪbɹɑːhˈiːm"), (r"ʃˈɜːk", "ʃˈɪɹk"), (r"kwɚɹˈæn|kɚɹˈæn|kɚɹˈɑːn|kwˈɔːɹən|kɔːɹˈæn|kəɹˈæn|kʊɹˈæn|kjˈʊɹɹən", "kʊɹˈɑːn")]
 old = k.tokenizer.phonemize
-SAY = {'Fatimah': 'fˈɑːtɪmə', 'Hajar': 'hˈɑːdʒɑɹ', 'Safa': 'sˈɑːfɑː', 'Marwa': 'mˈɑːɹwɑː', 'Zamzam': 'zˈæmzæm', 'tawakkul': 'tɑwˈɑːkkʊl', 'Alhamdulillah': 'ɑlhˌɑmdʊlɪllˈæː'}   # names said exactly like this
+SAY = {'Ar-Rahman': 'ɑɹ ɹɑhmˈɑːn', 'Adam': 'ˈɑːdæm', 'Surah': 'sˈuːɹɑ', 'Fatimah': 'fˈɑːtɪmə', 'Hajar': 'hˈɑːdʒɑɹ', 'Safa': 'sˈɑːfɑː', 'Marwa': 'mˈɑːɹwɑː', 'Zamzam': 'zˈæmzæm', 'tawakkul': 'tɑwˈɑːkkʊl', 'Alhamdulillah': 'ɑlhˌɑmdʊlɪllˈæː'}   # names said exactly like this
 def phon(s, lang):
     p = ' '.join(SAY[q] if q in SAY else old(q.strip(), lang) for q in re.split('('+'|'.join(SAY)+')', s) if q.strip())
     p = re.sub(r' ([.,?!:])', r'\1', p)

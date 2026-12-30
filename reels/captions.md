@@ -304,3 +304,64 @@ Sources: Quran 16:58-59, 81:8-9, 4:4, 4:7, 4:19, 58:1. Sahih al-Bukhari 4211 (th
 "Islam looks down on women"? Then explain this 🤍 Wait for the woman who swept the mosque. #WomenInIslam #ProphetMuhammad #Islam #Hadith #Quran
 
 **Cover:** `covers/17-women.jpg`
+
+## 18 The lunch that stayed fresh for 100 years
+
+**Instagram**
+This lunch stayed fresh for one hundred years. And it is in the Quran. 🍇
+
+A man passed a ruined town and wondered how it could ever live again. So Allah made him die for a hundred years, then brought him back. "How long did you stay?" "A day, or part of a day."
+
+His food had not changed. His donkey was only bones. And then, in front of his eyes, the bones rose.
+
+What looks dead in your life? A hope? A dream? A heart? He brings back bones. He can bring that back too.
+
+Send this to someone who has lost hope.
+
+Sources: Quran 2:259 (meaning). Figs, grapes and juice, and the donkey's bones coming together, are told in Tafsir Ibn Kathir; the Quran says "your food and your drink". The Quran does not name the man; some early scholars said he was Uzayr.
+#Quran #Islam #QuranStories #Hope #IslamicReminder
+
+**TikTok**
+100 years old and still fresh?? 🍇 Wait until you see the donkey. #Quran #Islam #QuranStories #IslamicReminder #Iman
+
+**Cover:** `covers/18-lunch.jpg`
+
+## 19 The jinn answered it better than us
+
+**Instagram**
+One question. Asked 31 times in one surah. And the jinn answered it better than us. 🔥
+
+"So which of the favours of your Lord will you both deny?" Both: humans and jinn.
+
+When the Prophet ﷺ recited Surah Ar-Rahman to his companions, they stayed silent. He told them the jinn gave a better answer. Every time they heard the question, they said: "Our Lord, we deny none of Your favours. All praise is Yours."
+
+Now you: name one blessing in the comments. 🤍
+
+Sources: Quran, Surah 55 (the question comes 31 times, from verse 13 to verse 77). Tirmidhi 3291 (meaning): many scholars grade it hasan, some have graded it weak. "We forget again and again" is a reflection, not a hadith.
+#SurahRahman #Quran #Islam #Gratitude #QuranFacts
+
+**TikTok**
+The jinn had a better answer than us 🔥 What would you say? #SurahRahman #Quran #Islam #Jinn #QuranFacts
+
+**Cover:** `covers/19-jinn.jpg`
+
+## 20 The bird that taught the first burial
+
+**Instagram**
+The first burial was taught by a bird. 🐦‍⬛
+
+Two sons of Adam each gave an offering. One was accepted, the other was not. Envy burned until he killed his own brother. Then he stood there, with no idea what to do. So Allah sent a crow, digging in the ground, to show him.
+
+It did not start with a weapon. It started with one small thought: why him, and not me?
+
+When you see a blessing on someone, pray for them. Then ask Allah for yours.
+
+Send this to a brother or sister you love.
+
+Sources: Quran 5:27-31 (meaning). That it was the first burial comes from the scholars' explanation of these verses; what each brother offered is also from tafsir. Crows: Swift and Marzluff, Animal Behaviour, 2015.
+#Quran #Islam #QuranStories #Envy #IslamicReminder
+
+**TikTok**
+A bird taught humans their first burial 🐦‍⬛ And it all began with envy. #Quran #Islam #QuranStories #IslamicReminder #Iman
+
+**Cover:** `covers/20-crow.jpg`
