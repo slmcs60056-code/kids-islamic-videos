@@ -1,5 +1,5 @@
 """python sound.py narration48.wav timing.js pops.json|- out.wav mood     Voice with quiet sound effects. No music.
-mood: fire | birds | none | bee | desert | fly | cave"""
+mood: fire | birds | none | bee | desert | fly | cave | women"""
 import json, os, re, sys
 js = open(sys.argv[2]).read(); get = lambda k: json.loads(re.search(rf"const {k}=(.*);", js)[1])
 END = get("END"); os.environ["FILM_SECONDS"] = str(round(END*30)/30); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -82,6 +82,19 @@ if mood == 'cave':                                                # night air in
         for t in np.arange(a, b, .09): add(fx, t, tick(1300), .035)
     for i, m in enumerate((76, 81, 88)): add(fx, say("nine", "nine")+.05+i*.13, bell(m, 2.4), .035)
     for i, m in enumerate((69, 76, 81)): add(fx, say("us", "care")+.05+i*.13, bell(m, 2.6), .03)
+if mood == 'women':                                               # evening air, a broom, a rocking cradle, soft bells
+    def air(a, b, g): m = int((b-a)*SR); t = np.arange(m)/SR; bed(a, b, band(m, 120, 520)*(.7+.3*np.sin(2*np.pi*.17*t)), g, .8)
+    def hush(): t = tt(.42); return band(len(t), 1500, 6500)*np.sin(np.pi*t/t[-1])**2
+    air(0, nx["before"], .02); air(at["heard"], nx["heard"], .014); air(say("sweep", "grave")-.6, nx["sweep"], .02); add(fx, say("before", "buried")+.2, thud(), .3)
+    for i in range(12): add(fx, say("hook", "knee")+i*.13, tick(700+60*i), .03, -.4+i*.06)
+    for i, t in enumerate(np.arange(at["sweep"]+.3, say("sweep", "gone")-.3, .785)): add(fx, t, hush(), .05, .3*(-1)**i)
+    for t in (say("fatimah", "walked")-.4,): swoosh(t, 1.1, 200, 1300, .035, -.6, -.2)
+    for i, t in enumerate(np.arange(say("cry", "baby"), nx["cry"]-.6, .35)): add(fx, t, tick(300 if i % 2 else 360), .04, .5)
+    for i in range(3): add(fx, say("mother", "mother", i), bell(76+[0, 2, 4][i], 2), .035)
+    add(fx, say("mother", "father"), bell(72, 2), .03)
+    for k, w in (("hook", "climb"), ("heard", "allah"), ("heard", "quran"), ("fatimah", "seat"), ("sweep", "prayed"), ("best", "women"), ("us", "daughter")):
+        for i, m in enumerate((69, 76, 81)): add(fx, say(k, w)+.05+i*.13, bell(m, 2.4), .026)
+    flock(at["best"]+.2, nx["best"], 0, 5, .018)
 v = sf.read(sys.argv[1])[0]; v = v[:N] if len(v) >= N else np.pad(v, (0, N-len(v)))
 AY = get("AYAH"); gate = np.ones(N)                               # quieter effects while the verse is read
 spans = [(a, b) for a, b, *_ in AY] or ([(say("quran", "from")-.3, say("quran", "people")+.8)] if "quran" in at and mood == 'bee' else [(say("quran", "do")-.2, nx["quran"]-1.2)] if mood == 'desert' else [])

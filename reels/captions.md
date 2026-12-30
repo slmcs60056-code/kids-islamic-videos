@@ -281,3 +281,24 @@ Sources: Quran 18:10-26. The sun and moon explanation of the nine is in Tafsir I
 Why does the Quran say 300 years... and then add 9? 🌙 The answer is in the sky. #SurahKahf #Quran #Islam #QuranFacts #Iman
 
 **Cover:** `covers/16-cave.jpg`
+
+## 17 He gave his knee as a step
+
+**Instagram**
+He led a whole nation. Yet he sat down by a camel and offered his knee as a step, so his wife could climb up. 🤍
+
+He stood up when his daughter walked in, and gave her his own seat. He asked for the grave of a woman who swept the mosque, and prayed for her. He made his prayer shorter when a baby cried, for the mother's sake.
+
+And the Quran gave women a share of the inheritance, a marriage gift of their own, and told men: live with them in kindness.
+
+"The best of you are those who are best to their women." ﷺ
+
+Send this to a woman who should know how precious she is.
+
+Sources: Quran 16:58-59, 81:8-9, 4:4, 4:7, 4:19, 58:1. Sahih al-Bukhari 4211 (the knee), 707 (the baby), 5971 (your mother), 458 and Sahih Muslim 956 (the mosque). Abu Dawud 5217 (Fatimah, may Allah be pleased with her). Tirmidhi 1162. Ibn Majah 2063 (the complaint). In Bukhari 458 the narrator is unsure if it was a woman or a man; other narrations say a woman. All quotes are meanings, not word for word.
+#Islam #WomenInIslam #ProphetMuhammad #Quran #IslamicReminder
+
+**TikTok**
+He led a nation, and gave his knee as a step for his wife 🤍 Wait for the woman who swept the mosque. #WomenInIslam #ProphetMuhammad #Islam #Hadith #Quran
+
+**Cover:** `covers/17-women.jpg`
