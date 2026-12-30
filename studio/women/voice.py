@@ -3,6 +3,7 @@ import sys, os, json
 src = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, src+"/..")
 from talk import *
 CARDS = [
+ ('ask', 'Islam looks {r:DOWN}\non women?', '', [('People say Islam looks down on women.', 0.3), ('Then explain this.', 0.45)]),
  ('hook', 'He gave his {g:KNEE}\nas a step', 'Bukhari 4211', [('He led a whole nation. Yet he sat down by a camel, and offered his knee as a step, so his wife could climb up.', 0.45), ('That was the Prophet, peace be upon him.', 0.7)]),
  ('before', 'Before {o:ISLAM}...', 'Surah An-Nahl 16:58-59', [('But look at the world he came to. Some fathers were ashamed of a daughter.', 0.35), ('Some buried her alive.', 0.9, 0.93)]),
  ('ayah', 'Then came a {r:QUESTION}', 'Surah At-Takwir 81:8-9', [('Then the Quran warned them of a day,', 0.35), ('READ', '081008', 'when the girl who was buried alive is asked: for what sin was she killed?', 1.1, 0.94)]),

@@ -20,7 +20,7 @@ def buzz(a, b, g=.03, f0=225):
     m = int((b-a)*SR); t = np.arange(m)/SR; f = f0*(1+.03*np.sin(2*np.pi*1.3*t)+.015*np.sin(2*np.pi*4.1*t)); p = 2*np.pi*np.cumsum(f)/SR; bed(a, b, sum(np.sin(h*p+h)/h**1.3 for h in range(1, 9))*(.8+.2*np.sin(2*np.pi*2.2*t)), g)
 for c in CARDS[:-1]:
     if c["start"] > 0: swoosh(c["start"]-.1, .45, 500, 3500, .022, .3, -.3)
-    for i, ch in enumerate(re.sub(r"\{\w:|\}|\n", "", c["title"])):
+    for i, ch in enumerate(re.sub(r"\{\w:|\}|\n", "", "" if c["name"] == "ask" else c["title"])):
         if ch != ' ' and i % 2 == 0: add(fx, c["start"]+.12+i/34, tap(), .016*rng.uniform(.6, 1), .1)
 if sys.argv[3] != '-':
     last = -9
@@ -86,6 +86,7 @@ if mood == 'women':                                               # evening air,
     def air(a, b, g): m = int((b-a)*SR); t = np.arange(m)/SR; bed(a, b, band(m, 120, 520)*(.7+.3*np.sin(2*np.pi*.17*t)), g, .8)
     def hush(): t = tt(.42); return band(len(t), 1500, 6500)*np.sin(np.pi*t/t[-1])**2
     air(0, nx["before"], .02); air(at["heard"], nx["heard"], .014); air(say("sweep", "grave")-.6, nx["sweep"], .02); add(fx, say("before", "buried")+.2, thud(), .3)
+    if 'ask' in at: add(fx, .05, thud(), .22); swoosh(say('ask', 'explain')-.25, .7, 400, 3800, .05, .4, -.6); add(fx, say('ask', 'explain'), bell(81, 2), .03)
     for i in range(12): add(fx, say("hook", "knee")+i*.13, tick(700+60*i), .03, -.4+i*.06)
     for i, t in enumerate(np.arange(at["sweep"]+.3, say("sweep", "gone")-.3, .785)): add(fx, t, hush(), .05, .3*(-1)**i)
     for t in (say("fatimah", "walked")-.4,): swoosh(t, 1.1, 200, 1300, .035, -.6, -.2)

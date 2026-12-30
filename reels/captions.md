@@ -285,6 +285,8 @@ Why does the Quran say 300 years... and then add 9? 🌙 The answer is in the sk
 ## 17 He gave his knee as a step
 
 **Instagram**
+People say Islam looks down on women. Then explain this.
+
 He led a whole nation. Yet he sat down by a camel and offered his knee as a step, so his wife could climb up. 🤍
 
 He stood up when his daughter walked in, and gave her his own seat. He asked for the grave of a woman who swept the mosque, and prayed for her. He made his prayer shorter when a baby cried, for the mother's sake.
@@ -299,6 +301,6 @@ Sources: Quran 16:58-59, 81:8-9, 4:4, 4:7, 4:19, 58:1. Sahih al-Bukhari 4211 (th
 #Islam #WomenInIslam #ProphetMuhammad #Quran #IslamicReminder
 
 **TikTok**
-He led a nation, and gave his knee as a step for his wife 🤍 Wait for the woman who swept the mosque. #WomenInIslam #ProphetMuhammad #Islam #Hadith #Quran
+"Islam looks down on women"? Then explain this 🤍 Wait for the woman who swept the mosque. #WomenInIslam #ProphetMuhammad #Islam #Hadith #Quran
 
 **Cover:** `covers/17-women.jpg`
